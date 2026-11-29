@@ -1,115 +1,59 @@
-# Operation Skyfall — Google Play Store Listing Kit
+# Operation Skyfall — Privacy Policy
 
-Everything needed for the Play Console **Main store listing**, plus the answers for the app-content forms. Every image in this folder is a frame rendered by the actual game (real battlefields, enemies, weapons and HUD). None are mock-ups.
+**Effective date:** 29 November 2026
+**App:** Operation Skyfall (Android, package `com.skyfall.operations`)
+**Developer:** Skyfall Studios ("we", "us")
 
----
+Operation Skyfall is an offline drone combat game with optional two-player local co-op. We do not operate a game server, and the game does not send us any data.
 
-## 1. App details
+## 1. What we collect
 
-| Field | Value | Limit |
-|---|---|---|
-| **App name** | Operation Skyfall: Drone War | 28 / 30 |
-| **Package** | `com.skyfall.operations` | fixed after the first upload |
-| **Default language** | English (United States), en-US | |
-| **App or game** | Game | |
-| **Category** | Action (alternative: Simulation) | |
-| **Free or paid** | Free | |
-| **Contains ads** | No | |
-| **In-app purchases** | No | |
-| **Tags (pick up to 5)** | Action, Shooter, Flight, Military, Offline | |
+We do not collect, receive or sell data about you or your play. The game has no accounts or sign-in, no advertising, no analytics, no tracking, no crash or diagnostic reporting to us, and no in-app purchases.
 
-### Short description (79 / 80)
+The game does not ask for access to your contacts, location, camera, microphone, photos or files, and does not use an advertising ID.
 
-```
-Fly 9 combat drones across 8 battlefields. Offline drone warfare & local co-op.
-```
+Google Play and Android may collect information under their own terms and privacy settings, for example when you install the app. If you email us, we receive your email address and whatever you write, and use it to answer you.
 
-### Full description (2,044 / 4,000)
+## 2. Data stored on your device
 
-```
-Take command of a combat drone squadron and fight across eight hostile battlefields in OPERATION SKYFALL, a fully offline 3D drone combat game built for modern Android phones.
+The game saves your progress and preferences in the app's own storage on your device:
 
-★ 9 COMBAT DRONES
-From the agile Scout to the stealth Specter, each airframe flies differently. Pick interceptors for dogfights, heavy gunships for armour, or strike fighters for deep bombing runs. Upgrade armour, speed, firepower and agility as you climb the ranks.
+- pilot name, level, experience, credits, tech points and unlocks
+- loadout, paint schemes, upgrades and achievements
+- mission results and career statistics
+- settings (audio, graphics, controls, HUD layout, controller buttons)
 
-★ 16 WEAPONS
-Cannons, railguns, flak, pulse lasers, air-to-air and air-to-ground missiles, swarm missiles, EMP missiles, cluster bombs and bunker-busting penetrators. Every weapon has its own role: some pierce, some burst, some stun electronics.
+We cannot see this data.
 
-★ 8 BATTLEFIELDS
-Desert, mountain passes, coastal naval base, dense urban combat, night operations, arctic tundra, jungle river delta and an active volcanic caldera.
+**Android backup.** The game does not turn off Android's backup feature. If backup is enabled on your device, Android may include the game's saved data in your device backup (for example, in your Google account) and may restore it after a reinstall or on a new device. That backup is handled by Android and your backup provider; we have no access to it. You can manage or turn off backup in your device settings.
 
-★ 20 MISSIONS, 12 MISSION TYPES
-Strike targets, survive waves, defend positions, escort allies, hunt a boss, win air superiority, fly a gauntlet of gates against the clock, infiltrate without being detected, intercept convoys, and rescue downed pilots under fire.
+**Deleting your data.** **Settings → Reset all progress** replaces your saved game with a new, empty profile. Uninstalling the app, or clearing its storage in Android settings, removes the game's data from the device. Copies in a device backup are managed through your backup settings.
 
-★ EARN YOUR ARSENAL
-Earn credits, tech points and pilot XP in every mission, then spend them in the hangar to unlock new drones, weapons and upgrades.
+## 3. Local co-op multiplayer
 
-★ LOCAL CO-OP
-Fly together on the same Wi-Fi or a phone hotspot. One phone hosts, the other joins with a short room code. No servers, no accounts.
+The optional **Co-op multiplayer** mode connects two phones **directly to each other** over the same Wi-Fi network or a phone hotspot. The game uses Android's network permission for this. The game does not use the connection to send anything to us.
 
-★ YOUR CONTROLS, YOUR WAY
-• Touch controls you can move and resize anywhere on screen
-• Global control-size setting, from 60% to 140%
-• 5-gear throttle with big SPEED + / – buttons
-• Full gamepad support (Xbox, PlayStation and Bluetooth/USB controllers) with press-to-bind button remapping, vibration and correct button prompts
+- The room code shown on screen is derived from the host phone's **local network address** and a session number. You choose whom to share it with.
+- The phones exchange the pilot name stored in each player's save, the selected drone and paint scheme, and the selected mission. During play they exchange drone movement and condition, weapon fire, enemy and objective state, on-screen mission messages, and mission results (victory, stars, score and rewards).
+- The game does **not encrypt** this traffic. It travels over the local network you choose, directly between the phones. Others who control or can monitor that network may be able to see it, so use a network you trust.
+- The other player's live session information is used while you are connected. Your own mission result is saved to your own progress.
 
-★ BUILT FOR YOUR PHONE
-Optimised for flagship Android devices, with quality presets and 30 / 60 / 120 FPS options.
+## 4. Game controllers
 
-★ PLAY OFFLINE, NO ADS, NO TRACKING
-Single-player needs no internet connection. Optional local co-op exchanges your display name and live gameplay state directly between two phones on the same Wi-Fi or hotspot. No game server or account is used. Your progress stays on your device.
+If you connect a game controller, the game reads its button and stick input, uses its name to show matching button labels, and may send it vibration. Your controller settings and button layout are saved on your device.
 
-Arm up, pilot. The sky is yours.
-```
+## 5. Children
 
-### Release notes for version 1.0 (≤500)
+The game contains stylised, non-graphic military combat and is not directed at children under 13. We do not collect data from any player.
 
-```
-First release of Operation Skyfall:
-• 9 drones, 16 weapons, 8 battlefields, 20 missions
-• Hangar progression with credits, tech points and upgrades
-• Local Wi-Fi / hotspot co-op
-• Movable, resizable touch controls + full gamepad support
-```
+## 6. Third-party content
 
----
+The game includes 3D models, textures, skies, fonts and music made by others. Credits are in **Settings → Credits & Licences** and in the project's licence records. These are files built into the game; they do not collect data.
 
-## 2. Graphic assets (all in `docs/playstore/`)
+## 7. Changes to this policy
 
-| Asset | File | Play requirement | Status |
-|---|---|---|---|
-| **App icon** | `icon_512.png` | 512 × 512 PNG (32-bit), ≤1 MB | Brand emblem (Branding/AppIcons/app_icon_512.png), RGB, full-bleed; the same art is the Android adaptive launcher icon |
-| **Feature graphic** | `feature_graphic.png` | 1024 × 500 PNG/JPG, no alpha | Real Desert battle render + brand wordmark, RGB (no alpha) |
-| **Phone screenshots** | `screenshots/01_…png` to `08_…png` | 2–8 images, 16:9, ≥1080 px for game promotion | Eight 1920 × 1080 gameplay frames with the HUD |
-| Extra screenshots (hangar, missions, menu) | `extra/UI_Hangar.png`, `extra/UI_MissionSelection.png`, `extra/UI_MainMenu.png` | optional, can replace any of the 8 | Real menu screens |
-| 7" / 10" tablet screenshots | reuse the same 1920 × 1080 set | optional | |
-| Promo video | YouTube URL | optional | Not made: needs a recording uploaded to YouTube |
+If a future version handles data differently, we will update this policy and change the effective date before that version is released.
 
-**Suggested screenshot order** (the first three are the ones most people see):
-1. `01_desert_strike`: missiles and tracers on a desert base
-2. `02_urban_assault`: city combat
-3. `03_night_ops`: night mission
-4. `06_volcanic_caldera`
-5. `05_arctic_intercept`
-6. `04_mountain_pass`
-7. `07_jungle_delta`
-8. `08_coastal_base`
+## 8. Contact
 
----
-
-## 3. App content forms (Policy → App content)
-
-| Form | Answer |
-|---|---|
-| **Privacy policy URL** | The public URL of `PRIVACY_POLICY.md`, e.g. `https://github.com/<owner>/OperationSkyfall/blob/main/PRIVACY_POLICY.md`, after it is pushed |
-| **Ads** | No, the app does not contain ads |
-| **App access** | All functionality is available without special access (no login) |
-| **Content rating (IARC questionnaire)** | Category: Game. Violence: yes, combat against vehicles and aircraft; no blood, gore, or harm to realistic humans shown. Sexuality, language, drugs, gambling: none. User interaction: no chat; local co-op only. Expected result: PEGI 12 / ESRB Teen / IARC 12+ |
-| **Target audience** | 13 and over (avoids the Families policy; the game is military-themed) |
-| **News app** | No |
-| **Data safety** | **No data collected, no data shared.** Data encrypted in transit: not applicable (no data leaves the device apart from local co-op gameplay packets between the players' own phones). Users can request deletion: data is local; uninstall or Settings → Reset deletes it |
-| **Government app** | No |
-| **Financial features** | None |
-| **Health** | None |
-
----
+Questions about this policy: **appworks.dheeraj@gmail.com**
