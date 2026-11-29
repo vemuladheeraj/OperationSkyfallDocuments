@@ -6,21 +6,36 @@
 
 ### Offline 3D military drone combat for Android
 
-**9 drones · 16 weapons · 8 battlefields · 12 game modes · 20 missions · 2-player local co-op · 0 internet required**
+**12 drones · 16 weapons · 10 battlefields · 12 game modes · 24 missions · 2-player local co-op · no internet required**
 
 ![Unity](https://img.shields.io/badge/Unity-6000.6.10f1-000000?logo=unity&logoColor=white)
 ![URP](https://img.shields.io/badge/URP-17.6-2b6cb0)
 ![Platform](https://img.shields.io/badge/Android-ARM64%20·%20Vulkan%20·%20GLES3-3ddc84?logo=android&logoColor=white)
 ![Backend](https://img.shields.io/badge/IL2CPP-min%20API%2028-orange)
 ![Offline](https://img.shields.io/badge/100%25-offline-success)
-![Tests](https://img.shields.io/badge/edit--mode%20tests-682%20passed-brightgreen)
-![C#](https://img.shields.io/badge/C%23-17k%20lines-512bd4?logo=csharp&logoColor=white)
+![Tests](https://img.shields.io/badge/edit--mode%20tests-885%20passed-brightgreen)
+![C#](https://img.shields.io/badge/C%23-24k%20lines-512bd4?logo=csharp&logoColor=white)
 
 <img src="docs/media/clip_desert_strike.gif" width="820" alt="Real gameplay: a strike run on a desert compound"/>
 
 *Real gameplay, captured frame by frame from the running game: live HUD, live enemies, real cannon fire and missiles. No mock-ups.*
 
 </div>
+
+---
+
+> This repository holds the public documents and media for Operation Skyfall. Build and project-layout notes below refer to the game's source project.
+
+## 📹 Recorded on a Samsung Galaxy S25 Ultra
+
+Screen recordings of the 29 November build running on the phone. Touch input was scripted from a PC over USB. The recordings have no sound.
+
+<table>
+<tr>
+<td align="center"><img src="docs/media/phone_desert_s25ultra.gif" width="420" alt="Phone recording: desert mission"/><br/><b>Desert</b>: Operation Desert Viper, SF-12 B1 Spirit<br/><a href="docs/media/phone_desert_s25ultra.mp4">▶ 45-second video</a></td>
+<td align="center"><img src="docs/media/phone_night_s25ultra.gif" width="420" alt="Phone recording: night mission"/><br/><b>Night</b>: Titan Skyfall Command, SF-12 B1 Spirit<br/><a href="docs/media/phone_night_s25ultra.mp4">▶ 45-second video</a></td>
+</tr>
+</table>
 
 ---
 
@@ -55,14 +70,14 @@ Every image and clip below comes from the game actually running: real missions, 
 <table>
 <tr>
 <td align="center"><img src="docs/playstore/extra/UI_Hangar.png" width="420"/><br/><b>Hangar</b>: buy, upgrade and equip</td>
-<td align="center"><img src="docs/playstore/extra/UI_MissionSelection.png" width="420"/><br/><b>Missions</b>: 20-mission campaign</td>
+<td align="center"><img src="docs/playstore/extra/UI_MissionSelection.png" width="420"/><br/><b>Missions</b>: campaign selection</td>
 </tr>
 </table>
 
 Progression runs on what you earn in battle:
 
 - **Credits, tech points and pilot XP** come from every mission. Mission 1 pays 2,500 CR, and later missions pay more. Star ratings and bonus objectives add extra.
-- **Drones** cost 4,000 to 50,000 CR and need a minimum pilot level. You start with the SF-01 Falcon Scout, and the SF-09 Specter needs level 12 and 50,000 CR.
+- **Drones** cost 4,000 to 72,000 CR and need a minimum pilot level. You start with the SF-01 Falcon Scout; the SF-12 B1 Spirit needs level 15 and 72,000 CR. Paint schemes are bought with credits too.
 - **Weapons** are bought individually and equipped in the hangar. **Upgrades** (armour, speed, firepower, agility) cost credits plus tech points per level.
 - **Missions** unlock as you complete the campaign.
 - **Developer mode:** a private 16-character code (Settings → Developer code) unlocks everything on one device, for testing. Only a salted SHA-256 hash ships in the game; turning it off returns to your real earned progress.
@@ -79,22 +94,22 @@ Progression runs on what you earn in battle:
 
 ---
 
-## 🛩️ The fleet: 9 player drones
+## 🛩️ The fleet: 12 player drones
 
 <div align="center">
-<img src="docs/media/trailer_battlefields.gif" width="720" alt="Flyover of all eight battlefields"/>
+<img src="docs/media/trailer_battlefields.gif" width="720" alt="Flyover of eight of the battlefields"/>
 
-*In-engine flyover of all eight battlefields: Desert → Mountain → Coastal → Urban → Night Ops → Arctic → Jungle → Volcanic.*
+*In-engine flyover of eight of the ten battlefields: Desert → Mountain → Coastal → Urban → Night Ops → Arctic → Jungle → Volcanic.*
 </div>
 
 
 <div align="center">
-<img src="docs/media/turntable_drones.gif" width="640" alt="Turntable of all nine player drones"/>
+<img src="docs/media/turntable_drones.gif" width="640" alt="Turntable of the first nine player drones"/>
 <br/>
-<img src="docs/media/lineup_drones.jpg" width="900" alt="All nine drones on the desert flight line"/>
+<img src="docs/media/lineup_drones.jpg" width="900" alt="The first nine drones on the desert flight line"/>
 </div>
 
-Every airframe is original procedural geometry with real **separate moving parts**: rotors and ducted fans spin with throttle, tilt-rotor nacelles swing from hover to cruise, weapon-bay doors open when a missile lock is held, and sensor turrets track the target. Missiles leave from actual pylons and bays; guns fire from real muzzles.
+SF-01 to SF-11 are original procedural airframes; SF-12 B1 Spirit is an imported model (the turntable and line-up above show the first nine). Drones have **separate moving parts** such as rotors, nacelles, weapon-bay doors and sensor turrets, and weapons fire from their own mounts.
 
 | # | Drone | Class | Hull | Top speed | Signature move |
 |---|---|---|---|---|---|
@@ -107,6 +122,9 @@ Every airframe is original procedural geometry with real **separate moving parts
 | 07 | **SF-07 Valkyrie** 🆕 | Air superiority | 780 | 112 | Forward-swept wing, twin root fans, railgun + swarm missiles, 5 flares |
 | 08 | **SF-08 Warhawk** 🆕 | Strike fighter | 1000 | 92 | Twin-boom, 4 tilting ducted fans, **6 pylons**, cluster bombs |
 | 09 | **SF-09 Specter Nighthawk** 🆕 | Electronic warfare | 700 | 104 | Blended wing, jamming pods, **−60 % radar signature**, EMP missiles |
+| 10 | **SF-10 Tempest** | Compound gunship | 1250 | 84 | Coaxial rotors, ducted pusher fan, chin turret, twin rocket pods |
+| 11 | **SF-11 Warden** | Joined-wing jet | 820 | 120 | Box wing, vectoring tip fans, internal bay |
+| 12 | **SF-12 B1 Spirit** | Stealth bomber | 1100 | 108 | Flying wing, **−65 % radar signature**, heavy ordnance |
 
 ---
 
@@ -137,9 +155,9 @@ Plus **flares** that genuinely decoy incoming enemy missiles.
 
 ---
 
-## 🌍 Battlefields: 8 procedurally built theatres
+## 🌍 Battlefields: 10 theatres built at runtime
 
-Every battlefield is generated at runtime: heightfield terrain, roads, an objective plateau, imported and procedural props, colliders, water, lighting, fog and post-processing. Seven use real HDRI skies; the volcano keeps a procedural ash sky on purpose.
+Every battlefield is generated at runtime: heightfield terrain, roads, an objective plateau, imported and procedural props, colliders, water, lighting, fog and post-processing. Most use real HDRI skies; the volcano keeps a procedural ash sky on purpose.
 
 | | |
 |---|---|
@@ -148,26 +166,39 @@ Every battlefield is generated at runtime: heightfield terrain, roads, an object
 | <img src="docs/media/battlefield_NightOps.jpg" width="430"/><br/>**Blackout Corridor**: moonlit valley, floodlit refinery, searchlights | <img src="docs/media/battlefield_ArcticTundra.jpg" width="430"/><br/>**Frostline Expanse** 🆕: polar twilight, ice ridges, research station |
 | <img src="docs/media/battlefield_JungleDelta.jpg" width="430"/><br/>**Viper River Delta** 🆕: meandering river, stilt village, gunboats | <img src="docs/media/battlefield_VolcanicCaldera.jpg" width="430"/><br/>**Ashfall Caldera** 🆕: active volcano, glowing lava rivers, geothermal plant |
 
+Two more are not pictured: **Redwall Canyon** (terraced badlands, mine and trestle) and **Glen Corran Valley** (fields, brick villages, bridges and an estate).
+
 ---
 
-## 🎯 12 game modes · 20-mission campaign
+## 🎯 12 game modes · 24-mission campaign
 
 | Mode | How you win | Missions |
 |---|---|---|
-| Target Destruction | Destroy every marked target | Desert Viper, Mountain Fortress, Coastal Embargo |
+| Target Destruction | Destroy every marked target | Desert Viper, Mountain Fortress, Coastal Embargo, Iron Quarry |
 | Enemy Waves | Survive and clear every wave | Canyon Intercept, Urban Firestorm |
 | Convoy Escort | Keep a friendly truck alive to the depot | Iron Convoy |
-| Base Defence | Hold the command post until evacuation | Island Defense Protocol |
+| Base Defence | Hold the command post until evacuation | Island Defense Protocol, Glen Defender |
 | Timed Survival | Stay alive until extraction | Skyscraper Siege |
 | Reconnaissance | Loiter over each site until the scan completes | Shadow Reconnaissance |
-| Boss Encounter | Bring down the Condor heavy gunship (3 phases) | Titan Skyfall Command |
+| Boss Encounter | Destroy the boss aircraft | Titan Skyfall Command, Highland Hammer |
 | **Air Superiority** 🆕 | Shoot down N aircraft; ground kills don't count | Frostbite Air War, Meridian Dogfight |
-| **Gauntlet Run** 🆕 | Thread glowing gates in order against the clock (each gate adds time) | Caldera Gauntlet, Kharan Ridge Run |
+| **Gauntlet Run** 🆕 | Thread glowing gates in order against the clock (each gate adds time) | Caldera Gauntlet, Kharan Ridge Run, Redwall Run |
 | **Stealth Infiltration** 🆕 | Destroy targets while a **detection meter** tracks enemy sensors. Fly low, don't boost. The alarm launches interceptors and starts a countdown | Silent Frost, Ghost Protocol |
 | **Convoy Intercept** 🆕 | Stop an armoured column before **any** vehicle reaches the exit | River of Steel, Sand Serpent |
 | **Search & Rescue** 🆕 | Hover **under 50 m and below 30 m/s** over downed pilots to winch them up, then return to the LZ | Delta Lifeline, Ashfall Rescue |
 
 Every mission awards 1–3 stars (objective · hull above 60 % · a mode-specific third star such as *never raise the alarm*), credits, XP and records.
+
+---
+
+## ⛰️ Cover works both ways
+
+Hills and buildings block sight for you and for the enemy; other units do not.
+
+- Enemies must **see you** to fire. When you break sight they head for your last known position; aircraft climb to look over the cover and ground units close in. Units alerted by radar keep hunting you, and bosses always know where you are, but both still need a clear shot.
+- **Enemy missiles lose their lock** after 0.6 s without sight of you.
+- Your target lock needs a clear view too, while your guided missiles climb over obstructions.
+- In stealth missions, sensors cannot detect you through cover.
 
 ---
 
@@ -222,27 +253,27 @@ Built on Unity's Input System with four action maps (**Flight · Combat · UI ·
 | System | Highlights |
 |---|---|
 | **Flight** | Arcade-sim banked flight, boost energy, terrain / ceiling / boundary protection, look-ahead chase camera with speed FOV and shake |
-| **Weapons** | Pooled projectiles with **swept sphere-casts** (fast rounds never tunnel), proportional homing with target lead, proximity fuzes, splash falloff, piercing, airburst, submunitions, burn and EMP status effects, swarm target assignment, top-attack guidance |
+| **Weapons** | Finite ammunition with supply crates; pooled projectiles with **swept sphere-casts** (fast rounds never tunnel), homing with target lead, proximity fuzes, splash falloff, piercing, airburst, submunitions, burn and EMP effects, swarm target assignment, top-attack guidance |
 | **Enemy AI** | 12 unit types, radar networks that raise alarms, missile launch warnings, 3-phase boss, chain explosions, falling and burning wrecks |
 | **Content pipeline** | Every drone, weapon, enemy, battlefield and mission is a ScriptableObject in `Resources/Data`, generated by `Tools/generate_data_assets.sh` and editable in the Inspector |
-| **Art** | `MeshBuilder` / `ModelFactory` procedural models with rigs, 55 imported and optimised CC0 / CC-BY models via glTFast, registry roles with procedural fallback everywhere |
+| **Art** | `MeshBuilder` / `ModelFactory` procedural models with rigs, plus imported models via glTFast, with baked distance LODs and procedural fallbacks |
 | **Rendering** | URP with HDR, ACES, bloom and grading; custom `Skyfall/VertexLit`, `Skyfall/Terrain` (4-layer world-projected PBR, biplanar cliffs, anti-tiling) and **`Skyfall/SkyPanoramic`** shaders, GPU-instanced scatter, 4 quality tiers |
 | **Mobile-safe HDR** | Phone GPUs run Unity's panoramic sky in fp16 (max 65,504), and the HDRI suns reach 264,000. The overflow turned the whole frame black on device. `Skyfall/SkyPanoramic` samples in full float and clamps radiance, and the camera's NaN guard is on. Verified on an S25 Ultra |
-| **Audio** | All SFX, engine loops, per-battlefield ambience (polar wind, jungle cicadas, volcanic rumble …) and two music themes are **synthesised at runtime** |
-| **Progression** | XP and levels, credits and tech points, 8 upgrade tracks per drone, 15 achievements, atomic JSON save with corrupt-file quarantine and migration. **Free-play** switch: everything selectable |
+| **Audio** | A recorded main-menu theme. Sound effects, engine loops, battlefield ambience and the combat theme are **synthesised at runtime** |
+| **Progression** | XP and levels, credits and tech points, upgrades, paint schemes, achievements, atomic JSON save with corrupt-file quarantine and migration |
 
 ---
 
 ## 🧪 Verification
 
-| Check | Command (`Unity.exe -batchmode -projectPath <path> -executeMethod …`) | Latest result |
+Latest results, 29 November 2026.
+
+| Check | Command (`Unity.exe -batchmode -projectPath <path> -executeMethod …`) | Result |
 |---|---|---|
-| Edit-mode suite | `SkyfallVerificationSuite.RunAllTestsCommandLine` | **644 / 644 passed** (content, models and rigs, combat, munition behaviours, status effects, all 8 battlefields generate, 12 modes configured, HUD layout maths, controller mapping, focus groups, shaders, scenes) |
-| Play-mode harness | `SkyfallPlayModeHarness.RunCommandLine` | Plays every mission, rotates through all 9 drones, fires all 16 weapons, and drives menus + flight with virtual Xbox / DualSense / DualShock 4 / generic pads (navigation, pause, disconnect, rumble, touch + pad). Latest full run: **329 / 329, all 20 missions completed, 0 runtime errors** |
-| Asset pipeline | `Skyfall.EditorTools.SkyfallAssetPipeline.RebuildAllCommandLine` | 55 prefabs, 8 battlefield profiles, 0 errors |
-| README media | `SkyfallReadmeMedia.RenderCommandLine` | Renders the battlefield flyovers, drone lineup and turntable in `docs/media` (GIF encoder built in) |
-| Real gameplay + store media | `SkyfallStoreMedia.RunCommandLine` | Plays a mission in each battlefield and captures HUD stills, gameplay GIFs, the Play Store screenshots, feature graphic and app icon |
-| Android build | `Skyfall.Editor.SkyfallBuildAutomation.BuildAndroidCommandLine` | ✅ 125.9 MB APK, 0 errors, installed and running on a Galaxy S25 Ultra |
+| Edit-mode suite | `SkyfallVerificationSuite.RunAllTestsCommandLine` | **885 passed, 0 failed** |
+| Play-mode harness | `SkyfallPlayModeHarness.RunCommandLine` | Latest full run **433 passed, 0 failed**, 0 runtime errors. An earlier run that day had one co-op check fail (431 / 1); the cause is not identified. The harness forces many objectives to finish, so it does not measure difficulty |
+| Android build | `Skyfall.Editor.SkyfallBuildAutomation.BuildAndroidCommandLine` | 139.3 MB APK, 0 errors, 2 warnings; installed and launched on a Galaxy S25 Ultra |
+| Phone performance | 4 minutes of hand play, coast and mountain maps | **60.0 fps average, 47.7 fps 1% low**, no thermal throttling reported. Long sessions and other maps are not measured |
 
 ---
 
@@ -267,7 +298,7 @@ The APK is signed with Unity's debug key: fine for your own devices, not for the
 Assets/_Project/
   Art/Shaders/        Skyfall/VertexLit · Terrain · SkyPanoramic · FX · Decal
   Art/Imported/       optimised GLB models (+ URP materials, LODs)
-  Resources/Data/     ScriptableObjects: 9 drones, 16 weapons, 12 enemies, 8 battlefields, 20 missions
+  Resources/Data/     ScriptableObjects: 12 drones, 16 weapons, 12 enemies, 10 battlefields, 24 missions
   Scenes/             Boot · MainMenu · Hangar · MissionSelection · Battlefield · MissionResults
   Scripts/Art/        MeshBuilder · ModelFactory (+ Fighters) · PropLibrary · DroneRigAnimator
   Scripts/Weapons/    WeaponController · Projectile · WeaponEffects (burn, EMP, swarm)
@@ -276,7 +307,7 @@ Assets/_Project/
   Editor/             asset pipeline · verification suite · play-mode harness · capture tools
 docs/media/           README images and GIFs (SkyfallReadmeMedia + SkyfallStoreMedia)
 docs/playstore/       Google Play listing kit: icon, feature graphic, screenshots, listing text
-PRIVACY_POLICY.md     Privacy policy (no data collected)
+PRIVACY_POLICY.md     Privacy policy
 Tools/generate_data_assets.sh   regenerates all data assets (keeps GUIDs)
 ```
 
@@ -284,14 +315,11 @@ Tools/generate_data_assets.sh   regenerates all data assets (keeps GUIDs)
 
 ## 🧭 Honest status
 
-- ✅ Implemented and passing edit-mode tests: everything listed above.
-- ✅ Device: installs and runs on a Galaxy S25 Ultra; desert mission and HUD verified on screen after the fp16 sky fix.
-- ✅ Full play-mode run: all 20 missions (including the five new modes) complete in the automated harness. Hand-played balance on device is still to do.
-- ✅ Fixed: the jungle's distant trees rendered as white blobs (foliage materials imported glossy or alpha-blended; the pipeline now forces matte, cut-out foliage), and the volcano was too dark with an olive sky (atmosphere, light and grade rebalanced).
-- 🟡 The HUD layout editor's on-device drag feel hasn't been reviewed yet.
-- 🟡 Controllers: mapping, menu navigation, hot-plug and touch + pad together are verified with the Input System's virtual Xbox, DualSense, DualShock 4 and generic pads driving the real game. They haven't yet been tested with **physical** controllers on a phone.
-
-More detail: `DEVELOPMENT_STATUS.md`, `BUILD_STATUS.md`, `TEST_RESULTS.md`, `MISSING_FEATURES.md`.
+- ✅ Automated tests pass as listed above.
+- ✅ Galaxy S25 Ultra: the current build launches and plays; a short performance check held 60 fps.
+- 🟡 Not yet judged by hand: difficulty and balance with the new cover rules, stealth missions, long-session heat and battery, most maps' performance.
+- 🟡 Not yet tested: two-phone co-op, and physical controllers on the phone (controller tests use virtual pads).
+- 🟡 Google Play: not released. The upload bundle predates the 29 November changes.
 
 ---
 
@@ -299,7 +327,7 @@ More detail: `DEVELOPMENT_STATUS.md`, `BUILD_STATUS.md`, `TEST_RESULTS.md`, `MIS
 
 <p align="center"><img src="Branding/Marketing/promotional_banner.png" width="820" alt="Promotional banner"/></p>
 
-The [Branding/](Branding/) folder holds the full brand pack, each asset as an individual file (see [BRANDING_ASSET_REPORT.md](Branding/Documentation/BRANDING_ASSET_REPORT.md)):
+The [Branding/](Branding/) folder holds the full brand pack, each asset as an individual file. A selection is included here:
 - **Logos:** primary, horizontal, emblem, and mono white / orange / dark.
 - **Icons:** the 512 px app icon, Android adaptive layers and a 1024 master; 18 HUD/UI icons (SVG + PNG); button skins.
 - **Screens:** splash, loading, main menu, pause and mission-map backgrounds.
@@ -316,14 +344,17 @@ Vectors are generated in code (outlined Rajdhani / Orbitron type, no filters). S
 ## 🛒 Google Play & privacy
 
 - **Store listing kit:** [docs/playstore/PLAYSTORE_LISTING.md](docs/playstore/PLAYSTORE_LISTING.md). It has the title, short and full descriptions, a 512 px icon, a 1024×500 feature graphic, eight 1920×1080 gameplay screenshots, and the answers for content rating and data safety.
-- **Privacy policy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md). The game collects **no data**: no accounts, ads, analytics or tracking, and progress stays on the device.
+- **Privacy policy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md). No accounts, ads, analytics or tracking, and we receive no game data. Progress is saved on your device (Android backup may copy it, if you have backup on). Local co-op sends game data directly between the two phones.
 
 <p align="center"><img src="docs/playstore/feature_graphic.png" width="640" alt="Play Store feature graphic"/></p>
 
 ## 📜 Credits & licences
 
-Third-party assets: Poly Haven (CC0) models, terrain textures and HDRIs; ambientCG (CC0) night skies; Sketchfab models under their listed licences. Full per-asset attribution is in [`Assets/_Project/Documentation/ThirdPartyLicenses.md`](Assets/_Project/Documentation/ThirdPartyLicenses.md) and the in-game **Settings → Credits & Licences** screen. One palm model is **CC-BY-NC**: disable `AssetRegistry.allowNonCommercial` before any commercial release.
+Third-party assets include Poly Haven (CC0) models, terrain textures and HDRIs; ambientCG (CC0) night skies; OFL fonts; and Sketchfab models under their listed licences. The game has a **Settings → Credits & Licences** screen.
 
-All drones, gameplay code, shaders, procedural art, VFX and synthesised audio are original to this project.
+- **Quad Rocket Launcher (XM222)** by [Vaportrash](https://sketchfab.com/vaportrash), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/), from [Sketchfab](https://sketchfab.com/3d-models/quad-rocket-launcher-xm222-2c999365f67e445599b7737291174e27). Modified for mobile use.
+- **To confirm before release:** the source and licence of the SF-12 B1 Spirit model and of the main-menu music.
 
-<div align="center"><sub>Built with Unity 6 · URP · a lot of procedural geometry · zero network calls</sub></div>
+The other drones, gameplay code, shaders, procedural art, VFX and synthesised audio are original to this project.
+
+<div align="center"><sub>Built with Unity 6 · URP · no ads · no analytics</sub></div>
