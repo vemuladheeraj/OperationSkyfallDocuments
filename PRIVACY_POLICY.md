@@ -113,12 +113,3 @@ First release of Operation Skyfall:
 | **Health** | None |
 
 ---
-
-## 4. Release checklist (things Play requires before publishing)
-
-1. **Android App Bundle (.aab)**, not an APK. Play only accepts AABs for new apps. The build script needs an upload keystore to sign it (see the next item).
-2. **Upload key.** Create a keystore once and back it up; you will need it for every future update. Enrol in **Play App Signing** (the default), and Google holds the final signing key.
-3. **Target API level.** New apps must target the latest required Android API level. The build targets the highest SDK installed ("Auto"). Check the level shown in Play Console after uploading.
-4. **New personal developer accounts:** Google requires a **closed test with at least 12 testers for 14 days** before you can apply for production access.
-5. **Contact email** (shown publicly on the listing): **appworks.dheeraj@gmail.com**, also in `PRIVACY_POLICY.md`.
-6. Version name `1.0`, version code `1`. Increase the version code on every upload.
