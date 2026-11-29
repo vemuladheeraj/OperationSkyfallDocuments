@@ -323,38 +323,6 @@ Tools/generate_data_assets.sh   regenerates all data assets (keeps GUIDs)
 
 ---
 
-## 🎨 Brand kit
-
-<p align="center"><img src="Branding/Marketing/promotional_banner.png" width="820" alt="Promotional banner"/></p>
-
-The [Branding/](Branding/) folder holds the full brand pack, each asset as an individual file. A selection is included here:
-- **Logos:** primary, horizontal, emblem, and mono white / orange / dark.
-- **Icons:** the 512 px app icon, Android adaptive layers and a 1024 master; 18 HUD/UI icons (SVG + PNG); button skins.
-- **Screens:** splash, loading, main menu, pause and mission-map backgrounds.
-- **Marketing:** banner, hero, drone and battlefield showcases, social post, Play feature graphic.
-
-Vectors are generated in code (outlined Rajdhani / Orbitron type, no filters). Screens and marketing are real in-engine renders with vector overlays. The game uses the brand icon and splash, the menu logo, a branded loading screen, the pause overlay, the briefing tactical map and the brand HUD icons.
-
-<table><tr>
-<td align="center"><img src="Branding/AppIcons/app_icon_512.png" width="160"/><br/>App icon</td>
-<td align="center"><img src="Branding/Marketing/hero_artwork.png" width="300"/><br/>Hero art</td>
-<td align="center"><img src="Branding/Marketing/drone_showcase.png" width="300"/><br/>Drone showcase</td>
-</tr></table>
-
-## 🛒 Google Play & privacy
-
-- **Store listing kit:** [docs/playstore/PLAYSTORE_LISTING.md](docs/playstore/PLAYSTORE_LISTING.md). It has the title, short and full descriptions, a 512 px icon, a 1024×500 feature graphic, eight 1920×1080 gameplay screenshots, and the answers for content rating and data safety.
-- **Privacy policy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md). No accounts, ads, analytics or tracking, and we receive no game data. Progress is saved on your device (Android backup may copy it, if you have backup on). Local co-op sends game data directly between the two phones.
-
-<p align="center"><img src="docs/playstore/feature_graphic.png" width="640" alt="Play Store feature graphic"/></p>
-
-## 📜 Credits & licences
-
-Third-party assets include Poly Haven (CC0) models, terrain textures and HDRIs; ambientCG (CC0) night skies; OFL fonts; and Sketchfab models under their listed licences. The game has a **Settings → Credits & Licences** screen.
-
-- **Quad Rocket Launcher (XM222)** by [Vaportrash](https://sketchfab.com/vaportrash), [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/), from [Sketchfab](https://sketchfab.com/3d-models/quad-rocket-launcher-xm222-2c999365f67e445599b7737291174e27). Modified for mobile use.
-- **To confirm before release:** the source and licence of the SF-12 B1 Spirit model and of the main-menu music.
-
 The other drones, gameplay code, shaders, procedural art, VFX and synthesised audio are original to this project.
 
 <div align="center"><sub>Built with Unity 6 · URP · no ads · no analytics</sub></div>
